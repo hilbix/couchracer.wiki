@@ -6,7 +6,7 @@ CouchDB follows the least-expected-result principle here.  Hence:  CouchDB repli
 
 ## No proper way to retrieve replication state
 
-First: You need to know the `replication-id` to retrieve the state.  It's stored as `_local` document of a DB (`/{DB}/_local/{replication-id}`):
+First: You need to know the `replication-id` to retrieve the state.  Then you find the state stored as `_local` document of a DB (`/{DB}/_local/{replication-id}`) on both sides:
 
 ```
 {
