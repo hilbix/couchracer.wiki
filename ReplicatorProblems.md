@@ -78,3 +78,4 @@ Not!  Because there is no trace of any information which documents failed and wh
 Note:
 
 - 4 of the missing docs were design documents.  However 1 design document was replicated with no information why the other 4 failed.
+- I was unable to locate the problems in the couchdb-log.  It's simply quite too big and busy.
