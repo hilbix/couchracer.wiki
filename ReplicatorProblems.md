@@ -74,3 +74,7 @@ See the `"id" : "6ce40bf24f9b6192932681bb127aa00b+continuous"`?  Well, it looks 
 Also see the `info.doc_write_failures` is set to 5?  Nice?
 
 Not!  Because there is no trace of any information which documents failed and why they failed.  Nope, the couchdb-logging is not a valid place where this information could be found, because this is not retrievable via the web API and needs `root` access to the machine.  No way!
+
+Note:
+
+- 4 of the missing docs were design documents.  However 1 design document was replicated with no information why the other 4 failed.
