@@ -4,7 +4,7 @@ Already my very first tests on CouchDB replication failed miserably.  5 document
 
 CouchDB follows the least-expected-result principle here.  Hence:  CouchDB replication cannot be used at all.
 
-## No prorper way to retrieve replication state
+## No proper way to retrieve replication state
 
 First: You need to know the `replication-id` to retrieve the state.  It's stored as `_local` document of a DB (`/{DB}/_local/{replication-id}`):
 
