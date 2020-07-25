@@ -255,7 +255,7 @@ For example if you update some document in one busy WebService, it can take seve
 > - `f(a1,b1,rnd1)`: Now `b1` is updated.  Again, `f` needs another `rnd` and alters the table appropriately
 > - `f(a1,b1,rnd2)`: This then is the final (stable) result of `f`
 >
-> When it comes to replay, so following sequences are allowed:
+> When it comes to replay, following sequences (and many more) may show up:
 >
 > - `f(a,b,rnd)` | `f(a,b,rnd1)` | `f(a,b,rnd2)` | `f(a1,b,rnd2)` | `f(a1,b1,rnd2)`:  First the `rnd` is updated, then the rest
 > - `f(a,b,rnd)` | `f(a1,b,rnd)` | `f(a1,b1,rnd)` | `f(a1,b1,rnd1)` | `f(a1,b1,rnd2)`: First everything else is update, then the rest
